@@ -1,13 +1,17 @@
-=== Login Logo ===
+=== Login Logo (Afterware maintained) ===
 Contributors: markjaquith  
 Donate link: http://txfx.net/wordpress-plugins/donate  
 Tags: customize, login, login screen, logo, custom logo  
-Requires at least: 5.1.2  
-Tested up to: 6.6 
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
+Tested up to: 7.1.5
+Stable tag: 0.10.3.1 
 
 Customize the logo on the WP login screen by simply dropping a file named login-logo.png into your WP content directory. CSS is automatic!
 
 == Description ==
+
+This is an independently maintained Afterware fork of Login Logo by Mark Jaquith. It is not endorsed by or affiliated with the original author.
 
 This plugin allows you to customize the logo on the WordPress login screen. There is zero configuration. You just drop the logo file into your WordPress content directory, named `login-logo.png` and this plugin takes over.
 
@@ -28,12 +32,6 @@ This plugin also works in the `mu-plugins` directory.
 5. If you have a multisite install, you can also use `login-logo-site-{$blog_id}.png` to assign a different login logo to each site.
 
 6. Done! The login screen will now use your logo.
-
-== Screenshots ==
-
-1. A login screen with a custom logo
-
-2. A source image
 
 == Changelog ==
 

@@ -1,10 +1,13 @@
 <?php
 /*
-Plugin Name: Login Logo
+Plugin Name: Login Logo (Afterware maintained)
 Description: Drop a PNG file named <code>login-logo.png</code> into your <code>wp-content</code> directory. This simple plugin takes care of the rest, with zero configuration. Transparent backgrounds work best. Crop it tight, with a width of 312 pixels, for best results.
-Version: 0.10.3
+Version: 0.10.3.1
+Update URI: https://updates.afterware.io/login-logo
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
 License: GPL
-Plugin URI: https://txfx.net/wordpress-plugins/login-logo/
+Plugin URI: https://afterware.io/plugins/login-logo
 Author: Mark Jaquith
 Author URI: https://coveredweb.com/
 
@@ -183,7 +186,9 @@ class CWS_Login_Logo_Plugin {
 		?>
 		<!-- Login Logo plugin for WordPress: https://txfx.net/wordpress-plugins/login-logo/ -->
 		<style>
-			.login h1 a {
+			/* Modified by Afterware on 2026-11-17, incorporating upstream d5acd73edcf854d76942db46c2ab3fef6c85050c. */
+			.login h1 a,
+			#login h1 a {
 				background: url(<?php echo esc_url_raw($this->get_location('url')); ?>) no-repeat top center;
 				width: <?php echo self::CUTOFF; ?>px;
 				height: <?php echo $this->get_height(); ?>px;
